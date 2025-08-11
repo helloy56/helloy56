@@ -17,7 +17,7 @@
 </div>
 
 ## Discord
-[![Discord Presence](https://lanyard-profile-readme.vercel.app/api/478095756994281472?theme=dark&bg=314e7d&animated=true&hideDiscrim=true&borderRadius=30px&idleMessage=Работает...)](https://discord.com/users/478095756994281472)
+[![Discord Presence](https://lanyard.cnrad.dev/api/478095756994281472?idleMessage=%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82...&hideDecoration=true)](https://discord.com/users/478095756994281472)
 <!---
 ## My stats:
 
