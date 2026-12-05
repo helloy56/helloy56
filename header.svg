@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="188" viewBox="0 0 840 188" role="img" aria-labelledby="title">
+  <title id="title">#T.Onishi</title>
+  <defs>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="838" height="186" rx="14"/>
+    </clipPath>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#688dbb" stroke-opacity=".14"/>
+    </pattern>
+    <radialGradient id="moon" cx=".28" cy=".2" r=".86">
+      <stop stop-color="#7197c4"/>
+      <stop offset=".52" stop-color="#34537a"/>
+      <stop offset="1" stop-color="#131e32"/>
+    </radialGradient>
+    <linearGradient id="orbit" x2="1" y2="1">
+      <stop stop-color="#436695" stop-opacity=".16"/>
+      <stop offset=".52" stop-color="#9bc7fb" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#436695" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h840v188H0z" fill="#0b111c"/>
+    <path d="M0 0h840v188H0z" fill="url(#grid)"/>
+    <circle cx="681" cy="93" r="77" fill="none" stroke="#2b405e" stroke-dasharray="2 6"/>
+    <path d="M681 11v9m0 146v9M598 93h9m148 0h9" fill="none" stroke="#4b6b95"/>
+    <ellipse cx="681" cy="93" rx="112" ry="25" transform="rotate(-23 681 93)" fill="none" stroke="#37557c"/>
+    <circle cx="681" cy="93" r="53" fill="url(#moon)" stroke="#799cc6" stroke-opacity=".6"/>
+    <path d="M645 58c-14 17-11 38 1 54 11 14 29 22 47 21M655 48c-12 9-17 19-17 29m32-31c-17 8-21 25-16 39 5 17 20 25 36 26 15 1 29-8 39-21m-4 22c-12 16-36 20-51 9" fill="none" stroke="#b1d0f0" stroke-opacity=".28"/>
+    <path d="M579 139c15 14 70 4 124-19s96-56 83-70" fill="none" stroke="url(#orbit)" stroke-width="1.5"/>
+    <g fill="#a9cfff">
+      <circle cx="605" cy="143" r="4"/>
+      <circle cx="772" cy="63" r="2.5"/>
+      <circle cx="605" cy="45" r="1.5" opacity=".67"/>
+      <circle cx="761" cy="143" r="1.5" opacity=".6"/>
+      <circle cx="550" cy="115" r="1.5" opacity=".43"/>
+    </g>
+    <path d="M771 29v12m-6-6h12M575 59v10m-5-5h10" stroke="#82acd9" stroke-opacity=".8"/>
+    <text x="44" y="117" fill="#ecf1fa" font-family="Cascadia Mono, Consolas, monospace" font-size="57" font-weight="700" letter-spacing="-2"><tspan fill="#89b8ee">#</tspan>T.Onishi</text>
+  </g>
+  <rect x=".5" y=".5" width="839" height="187" rx="14" fill="none" stroke="#2c3b52"/>
+</svg>
